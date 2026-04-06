@@ -36,6 +36,3 @@
 - [x] Run frontend dev server
 - [x] Test auth flow
 - [x] Test prediction flow
-
-admin@diseaseprediction.com
-Admin@123456

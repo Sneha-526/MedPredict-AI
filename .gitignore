@@ -10,17 +10,38 @@ lerna-debug.log*
 node_modules
 dist
 dist-ssr
-*.local
+# Environment files
+.env
+.env.*
+!.env.production
+*.enc
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.firebase/
+.firebase/
+
+# OS
+.DS_Store
+Thumbs.db
 
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
 .idea
-.DS_Store
 *.suo
 *.ntvs*
 *.njsproj
 *.sln
 *.sw?
-.env
-backend/.env
