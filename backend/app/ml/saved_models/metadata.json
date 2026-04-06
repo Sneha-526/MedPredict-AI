@@ -1,0 +1,8 @@
+{
+  "version": "20260406_135433",
+  "accuracy": 1.0,
+  "n_symptoms": 131,
+  "n_diseases": 41,
+  "n_training_samples": 164,
+  "trained_at": "2026-04-06T13:54:33.310248"
+}
